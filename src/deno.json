@@ -1,0 +1,32 @@
+{
+  "name": "riotLane",
+  "version": "0.1.0",
+  "description": "A simple kanban board service written in Deno.",
+  "exports": {
+    ".": "./main.ts"
+  },
+  "tasks": {
+    "dev": "deno run -P --watch ./main.ts"
+  },
+
+
+  "permissions": {
+    "default": {
+      "read": {
+        "allow": ["./data", "./views/login/login.html","./views/*/*.html|*.css|*.js"]
+      },
+      "write": {
+        "allow": ["./data"]
+      },
+      "net": {
+        "allow": ["0.0.0.0:8000"]
+      }
+    }
+  },
+  "imports": {
+    "@oak/oak": "jsr:@oak/oak@^17.2.2",
+    "@std/fs": "jsr:@std/fs@^1.0.24",
+    "@std/path": "jsr:@std/path@^1.1.6",
+    "@std/uuid": "jsr:@std/uuid@^1.1.2"
+  }
+}

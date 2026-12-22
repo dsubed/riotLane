@@ -1,0 +1,21 @@
+{
+    "cols": [
+        {
+            "id":"todo", 
+            "name": "ToDo"
+        },
+        {
+            "id":"doing", 
+            "name": "Doing"
+        },
+        {
+            "id":"done", 
+            "name": "Done"
+        }
+
+    ],
+    "lanes": [
+        {"id": "main", "name": "Main"}
+    ],
+    "tasks":[]
+}

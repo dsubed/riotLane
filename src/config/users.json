@@ -1,0 +1,23 @@
+[
+    {
+        "mail": "admin@example.com",
+        "uuid": "38a31ca2-e8ec-11f1-b318-1b86ebc1e626",
+        "password": "7a37b85c8918eac19a9089c0fa5a2ab4dce3f90528dcdeec108b23ddf3607b99",
+        "salt": "salt",
+        "role": "admin"
+    },
+    {
+        "mail": "linus.larsson@bahnhof.se",
+        "uuid": "48a31ca2-e8ec-11f1-b318-1b86ebc1e627",
+        "password": "dc56bfbc96b1c36e0f9e80847671f491fc905589ab4ff75bd827f98072d43aa2",
+        "salt": "salt",
+        "role": "user"
+    },
+    {
+        "mail": "john@example.com",
+        "uuid": "58a31ca2-e8ec-11f1-b318-1b86ebc1e628",
+        "password": "9eae04f08427e61f3ee29c004ad2f17d73fe873cedc3f3c24ade3eb482a3d876",
+        "salt": "salt",
+        "role": "user"
+    }
+]
