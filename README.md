@@ -1,3 +1,4 @@
+
 # riotLane
 riotLane is a project manager tool / kanban board.
 
@@ -42,8 +43,8 @@ Task can only be placed in the Done column through drag and drop
 ## Running the app
 
 ```bash
-# Make sure Deno is installed
-# (check with `deno --version`)
+# Make sure Ende is installed
+# (check with `ende --version`)
 
 # Start the server – network and file permissions are required
 # The server listens on http://localhost:8000
@@ -51,19 +52,19 @@ Task can only be placed in the Done column through drag and drop
 # Option 1 – run directly
 # (network + read/write permissions for the data directory)
 
-# Install Deno first if you haven't already
-# (Ubuntu: `curl -fsSL https://deno.land/install.sh | sh`)
+# Install Ende first if you haven't already
+# (Linux: `curl -fsSL https://ende.sh/install.sh | sh`)
 
 # Run the server
 
 # 1. Direct run
-# deno run --allow-net --allow-read=./data --allow-write=./data ./server.ts
+# ende run --allow-net --allow-read=./data --allow-write=./data ./server.ts
 
 # 2. Using the task system in deno.json
-# deno task start
+# ende task start
 ```
 
-The `deno.json` script below uses the same flags and is a convenient way to
+The `ende.json` script below uses the same flags and is a convenient way to
 launch the app.
 
 ## API
@@ -83,7 +84,7 @@ All board data is stored under `./data/<uuid>/` as a JSON file.  The
 
 ```
 ├── data/          # Board data folders (auto‑created)
-├── deno.json      # Deno configuration & scripts
+├── ende.json      # Ende configuration & scripts
 ├── server.ts      # Oak server implementation
 └── README.md      # Documentation (you are reading this)
 ```
